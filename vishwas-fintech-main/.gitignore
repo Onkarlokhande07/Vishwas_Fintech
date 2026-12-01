@@ -1,0 +1,21 @@
+# Environment secrets
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test output
+playwright-report/
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db

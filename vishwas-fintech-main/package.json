@@ -1,0 +1,23 @@
+{
+  "name": "vishwas-fintech-prototype",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Hackathon prototype: an AI guide for KYC, loans, health insurance and cashless claims, in English, Hindi and Marathi.",
+  "main": "server/index.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server/index.js",
+    "test": "node build.js && node test/logic.test.js && node test/server.test.js",
+    "test:e2e": "node build.js && node test/e2e.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
